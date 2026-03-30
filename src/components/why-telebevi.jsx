@@ -54,7 +54,7 @@ const WhyTelebevi = () => {
         </div>
 
         <div className="cta-section">
-          <h3 className="cta-title">Hazır başlamağa?</h3>
+          <h3 className="cta-title">Hazırsan başlamağa?</h3>
           <p className="cta-description">Qeydiyyatdan keçin və ən yaxşı yaşayış yerlərini kəşf edin</p>
           <button className="cta-button" onClick={() => navigate("/register")} style={{cursor:"pointer"}}>İndi Qeydiyyatdan Keç</button>
         </div>
